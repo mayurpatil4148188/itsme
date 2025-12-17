@@ -38,10 +38,10 @@ I bring a practical, problem-solving mindset to every project and thrive in envi
 
 ## Technical Skills
 
-- Frontend: React, Next.js, Bootstrap, jQuery  
+- Frontend: React, Next.js, Bootstrap, Vuejs, jQuery  
 - Backend: Laravel, PHP, Python, Node.js  
 - Cloud & Infrastructure: Amazon Web Services (AWS)  
-- Databases: MySQL, DynamoDB  
+- Databases: MySQL, DynamoDB, Mongodb
 - Architecture: REST APIs, CRM systems, workflow-driven platforms  
 
 ---
